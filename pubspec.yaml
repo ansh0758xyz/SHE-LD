@@ -1,0 +1,43 @@
+name: she_ld
+description: "A High-Reliability, Multi-Modal Emergency Response & Rapid SOS Dispatch Platform"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core & Authentication
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+  
+  # Cloud Database
+  cloud_firestore: ^4.15.8
+
+  # Hardware & Geolocation
+  geolocator: ^10.1.0
+
+  # Native Protocols (WhatsApp & SMS Launching)
+  url_launcher: ^6.2.2
+
+  # Motion Sensors (Shake & Fall Detection)
+  sensors_plus: ^5.0.1
+
+  # Route Map, Geocoding & Routing API Calls
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  http: ^1.2.2
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
